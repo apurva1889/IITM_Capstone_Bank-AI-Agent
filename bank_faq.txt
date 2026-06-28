@@ -1,0 +1,120 @@
+BANK FAQ & POLICY KNOWLEDGE BASE
+AI Banking Support Agent — Retrieval Document
+================================================
+
+SECTION 1: SAVINGS ACCOUNT POLICIES
+--------------------------------------
+Q: What is the minimum balance required for a savings account?
+A: The minimum average monthly balance (AMB) for a regular savings account is Rs. 10,000. For a basic savings account, there is no minimum balance requirement. For a premium savings account, the minimum balance is Rs. 25,000.
+
+Q: What fees are charged if I fall below the minimum balance?
+A: If your average monthly balance falls below Rs. 10,000, a non-maintenance fee of Rs. 300 per month is charged. If the balance falls below Rs. 5,000, the fee increases to Rs. 500 per month. No fee is charged on basic savings accounts.
+
+Q: What is the interest rate on savings accounts?
+A: Regular savings accounts earn 3.5% per annum on balances up to Rs. 1 lakh, and 4.0% per annum on balances above Rs. 1 lakh. Interest is calculated daily and credited quarterly.
+
+Q: How many free ATM transactions are allowed per month?
+A: Customers are entitled to 5 free ATM transactions per month at our own ATMs, and 3 free transactions at other bank ATMs. Beyond this limit, a charge of Rs. 20 per transaction applies.
+
+Q: Can I open a joint savings account?
+A: Yes, joint savings accounts can be opened with up to 3 account holders. All holders must provide KYC documents. The account can be operated on an Either or Survivor or Joint basis as per your preference.
+
+SECTION 2: CURRENT ACCOUNT POLICIES
+--------------------------------------
+Q: What is the minimum balance for a current account?
+A: The minimum average monthly balance for a current account is Rs. 25,000 for a standard current account and Rs. 1,00,000 for a premium current account. Non-maintenance charges of Rs. 750 per month apply if the balance falls below the required limit.
+
+Q: Are there transaction limits on current accounts?
+A: Current accounts have no limits on the number of transactions. Cash deposit limit is Rs. 10 lakhs per day. NEFT and RTGS transactions are available 24x7 through internet banking.
+
+SECTION 3: FIXED DEPOSIT POLICIES
+--------------------------------------
+Q: What are the interest rates for fixed deposits?
+A: Fixed deposit interest rates vary by tenure. For 7-45 days: 4.5%, 46-179 days: 5.5%, 180-364 days: 6.25%, 1 year to less than 2 years: 6.8%, 2 years to 3 years: 7.0%, above 3 years: 6.75%. Senior citizens receive an additional 0.5% on all tenures.
+
+Q: What is the minimum amount to open a fixed deposit?
+A: The minimum amount to open a fixed deposit is Rs. 1,000. There is no upper limit. Fixed deposits can be opened for tenures ranging from 7 days to 10 years.
+
+Q: Can I break my fixed deposit before maturity?
+A: Yes, premature withdrawal is allowed. However, a penalty of 1% is deducted from the applicable interest rate. No penalty applies for premature withdrawal after 1 year if the customer is a senior citizen.
+
+Q: Is TDS applicable on fixed deposit interest?
+A: TDS at 10% is deducted if the total interest earned exceeds Rs. 40,000 per financial year (Rs. 50,000 for senior citizens). Customers can submit Form 15G or 15H to avoid TDS deduction if their income is below the taxable limit.
+
+SECTION 4: LOAN PRODUCTS
+--------------------------------------
+Q: What home loan products do you offer?
+A: We offer home purchase loans, home construction loans, home improvement loans, and balance transfer home loans. Loan amounts range from Rs. 5 lakhs to Rs. 5 crores. Repayment tenure is up to 30 years.
+
+Q: What is the eligibility for a home loan?
+A: Eligibility criteria: minimum age 21 years, maximum age 65 years at loan maturity, minimum monthly income Rs. 25,000 for salaried and Rs. 3 lakhs annual income for self-employed, minimum 6 months relationship with the bank, credit score of 700 or above recommended.
+
+Q: What documents are required for a home loan?
+A: Required documents: proof of identity (Aadhaar, PAN card), proof of address, last 3 months salary slips for salaried applicants, last 2 years ITR with computation for self-employed, last 6 months bank statements, property documents including sale agreement and title deed, and passport-size photographs.
+
+Q: What are the home loan interest rates?
+A: Home loan interest rates start at 8.5% per annum for salaried applicants and 8.75% for self-employed. Rates are linked to the repo rate and subject to change. Women applicants receive a 0.05% concession on interest rates.
+
+Q: What is the eligibility for a personal loan?
+A: Personal loan eligibility: minimum age 23 years, maximum age 58 years, minimum monthly salary Rs. 20,000, minimum 12 months with current employer, minimum 1 year relationship with the bank, credit score 700 or above. Loan amount ranges from Rs. 50,000 to Rs. 20 lakhs.
+
+Q: What is the eligibility for a car loan?
+A: Car loan eligibility: minimum age 21 years, maximum age 65 years at loan maturity, minimum monthly income Rs. 15,000, any tenure of relationship with the bank. Financing up to 90% of on-road price. Repayment tenure up to 7 years.
+
+SECTION 5: CREDIT CARD POLICIES
+--------------------------------------
+Q: What credit cards do you offer?
+A: We offer four credit card variants: Classic (entry level, no annual fee first year), Gold (Rs. 500 annual fee, 2x rewards on shopping), Platinum (Rs. 1,500 annual fee, 3x rewards, airport lounge access), and Signature (Rs. 5,000 annual fee, premium benefits, concierge service).
+
+Q: What is the minimum income required for a credit card?
+A: Minimum income requirements: Classic card Rs. 15,000 per month, Gold card Rs. 25,000 per month, Platinum card Rs. 50,000 per month, Signature card Rs. 1,00,000 per month.
+
+Q: How do I block a lost or stolen credit card?
+A: To block a lost or stolen card immediately: call our 24x7 helpline 1800-XXX-XXXX, use the mobile banking app under Cards > Block Card, or send SMS BLOCK <last 4 digits> to 5XXXXX. A replacement card will be issued within 5-7 working days.
+
+Q: What is the credit card billing cycle?
+A: The billing cycle is monthly. Statement is generated on the statement date and payment is due 20 days after the statement date. Minimum payment due is 5% of total outstanding or Rs. 200, whichever is higher. Late payment fee of Rs. 500 is charged if payment is not received by due date.
+
+SECTION 6: DIGITAL BANKING
+--------------------------------------
+Q: How do I register for internet banking?
+A: To register for internet banking: visit our website and click on New User Registration, enter your account number and registered mobile number, verify OTP sent to your mobile, set a username and password, and login. You can also register at any branch or ATM.
+
+Q: What transactions can I do through internet banking?
+A: Internet banking allows: fund transfers (NEFT, RTGS, IMPS, UPI), bill payments, fixed deposit creation and management, account statement download, cheque book request, stop payment instructions, and updating profile information.
+
+Q: Is there a transaction limit on internet banking?
+A: Default transaction limits: IMPS up to Rs. 2 lakhs per day, NEFT up to Rs. 10 lakhs per day, RTGS minimum Rs. 2 lakhs, maximum Rs. 50 lakhs per day. Limits can be enhanced by visiting the branch with a written request.
+
+SECTION 7: BRANCH & SERVICE INFORMATION
+--------------------------------------
+Q: What are the branch timings?
+A: Branch timings are Monday to Friday 10:00 AM to 4:00 PM, Saturday 10:00 AM to 1:00 PM (select branches only), closed on Sundays and public holidays. Extended hours branches are open Monday to Friday 9:00 AM to 6:00 PM — check the branch locator for details.
+
+Q: How do I find the nearest branch or ATM?
+A: Use the branch and ATM locator on our website or mobile banking app. Enter your city, area, or PIN code to find the nearest branch or ATM with address, timings, and contact number.
+
+Q: What is the customer care helpline number?
+A: 24x7 customer care helpline: 1800-XXX-XXXX (toll free). For NRI customers: +91-XX-XXXXXXXX. Email support: support@bank.com. Response time for email queries is within 2 working days.
+
+SECTION 8: NRI BANKING
+--------------------------------------
+Q: What NRI account types do you offer?
+A: We offer three NRI account types: NRE (Non-Resident External) account for parking foreign earnings, freely repatriable, interest tax-free in India; NRO (Non-Resident Ordinary) account for managing income earned in India such as rent or dividends; and FCNR (Foreign Currency Non-Resident) account for fixed deposits in foreign currency.
+
+Q: What documents are required to open an NRI account?
+A: Required documents for NRI account: valid passport copy, valid visa or work permit or residence permit, overseas address proof, Indian address proof, PAN card or Form 60, and passport-size photographs. Documents must be self-attested and notarized by Indian Embassy or a notary public.
+
+Q: Can NRI customers use internet banking?
+A: Yes, NRI customers can access internet banking and mobile banking for all their accounts. International transactions, fund transfers to India, and account management are all available online.
+
+SECTION 9: COMPLAINTS & ESCALATION
+--------------------------------------
+Q: How do I raise a complaint?
+A: Complaints can be raised through: mobile banking app under Help > Raise Complaint, our website contact form, calling 1800-XXX-XXXX, visiting any branch, or emailing complaints@bank.com. A complaint reference number will be provided and resolution is within 7 working days.
+
+Q: What if my complaint is not resolved?
+A: If your complaint is not resolved within 7 working days or you are not satisfied with the resolution, you can escalate to our Nodal Officer at nodal@bank.com or write to the Banking Ombudsman appointed by the Reserve Bank of India for your region.
+
+Q: How do I report an unauthorized transaction?
+A: Report unauthorized transactions immediately by calling 1800-XXX-XXXX (24x7), blocking your card through the mobile app, and raising a dispute through the app under Accounts > Dispute a Transaction. The bank will investigate and revert within 10 working days. Zero liability applies if reported within 3 days.
